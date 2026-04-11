@@ -1,0 +1,36 @@
+.scoreboard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.entry {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm);
+  background: var(--color-background);
+  border-radius: var(--radius-sm);
+}
+
+.entry.eliminated {
+  opacity: 0.5;
+}
+
+.icon {
+  font-size: 1.25rem;
+}
+
+.name {
+  flex: 1;
+  font-weight: 500;
+}
+
+.score {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.status {
+  font-size: 0.875rem;
+}

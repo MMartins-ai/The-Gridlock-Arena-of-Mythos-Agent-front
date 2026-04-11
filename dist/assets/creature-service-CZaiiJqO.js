@@ -1,0 +1,1 @@
+import{a as r}from"./index-D4Ahb9Iq.js";function a(e,t){return r(`/creatures?page=${e}&size=${t}`)}function n(e){return r("/creatures",{method:"POST",body:e})}function s(e){return r(`/creatures/${e}`)}function c(e,t){return r(`/creatures/${e}`,{method:"PUT",body:t})}function o(e){return r(`/creatures/${e}`,{method:"DELETE"})}export{n as c,o as d,s as g,a as l,c as u};

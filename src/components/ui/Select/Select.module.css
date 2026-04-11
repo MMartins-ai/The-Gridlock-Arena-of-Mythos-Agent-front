@@ -1,0 +1,5 @@
+.wrapper { display: flex; flex-direction: column; gap: var(--space-xs); }
+.label { font-size: var(--font-size-sm); color: var(--color-text-muted); }
+.select { background-color: var(--color-bg-input); color: var(--color-text); border: 1px solid var(--color-border); border-radius: var(--radius-sm); padding: var(--space-sm) var(--space-md); font-size: var(--font-size-md); transition: border-color var(--transition-fast); }
+.select:focus { outline: none; border-color: var(--color-border-focus); }
+.error { color: var(--color-danger); font-size: var(--font-size-xs); }

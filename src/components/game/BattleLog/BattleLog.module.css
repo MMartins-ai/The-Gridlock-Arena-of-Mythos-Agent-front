@@ -1,0 +1,42 @@
+.log {
+  max-height: 300px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.event {
+  padding: var(--space-sm);
+  background: var(--color-background);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+}
+
+.movement {
+  color: var(--color-text-secondary);
+}
+
+.battle {
+  border-left: 3px solid var(--color-danger);
+  padding-left: var(--space-sm);
+}
+
+.winner {
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+.defeated {
+  color: var(--color-danger);
+}
+
+.points {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.empty {
+  color: var(--color-text-secondary);
+  font-style: italic;
+}

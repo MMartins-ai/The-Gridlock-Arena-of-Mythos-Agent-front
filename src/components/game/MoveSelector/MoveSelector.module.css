@@ -1,0 +1,13 @@
+.wrapper { display: flex; flex-direction: column; gap: var(--space-sm); }
+.label { font-size: var(--font-size-sm); color: var(--color-text-muted); }
+.buttons { display: grid; grid-template-areas: ". up ." "left . right" ". down ."; grid-template-columns: repeat(3, 48px); gap: 4px; justify-content: center; }
+.btn { width: 48px; height: 48px; background-color: var(--color-bg-elevated); border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-size: 1.2rem; cursor: pointer; transition: border-color var(--transition-fast); display: flex; align-items: center; justify-content: center; }
+.btn:hover:not(:disabled) { border-color: var(--color-primary); }
+.btn:disabled { opacity: 0.3; cursor: not-allowed; }
+.up { grid-area: up; }
+.down { grid-area: down; }
+.left { grid-area: left; }
+.right { grid-area: right; }
+.controls { display: flex; gap: var(--space-sm); justify-content: center; }
+.controlBtn { background: none; border: 1px solid var(--color-border); color: var(--color-text-muted); padding: var(--space-xs) var(--space-sm); border-radius: var(--radius-sm); cursor: pointer; font-size: var(--font-size-xs); }
+.controlBtn:hover { border-color: var(--color-danger); color: var(--color-danger); }

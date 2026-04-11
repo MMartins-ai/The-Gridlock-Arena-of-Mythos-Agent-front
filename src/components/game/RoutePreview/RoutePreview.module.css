@@ -1,0 +1,2 @@
+.route { position: absolute; top: 0; left: 0; right: 0; bottom: 0; pointer-events: none; }
+.dot { position: absolute; width: 8px; height: 8px; border-radius: 50%; background-color: var(--color-primary); opacity: 0.6; transform: translate(-50%, -50%); }

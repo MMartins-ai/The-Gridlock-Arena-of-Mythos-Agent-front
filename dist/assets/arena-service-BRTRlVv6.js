@@ -1,0 +1,1 @@
+import{a as e}from"./index-D4Ahb9Iq.js";function t(a,n){return e(`/arenas?page=${a}&size=${n}`)}function s(a){return e("/arenas",{method:"POST",body:a})}function i(a){return e(`/arenas/${a}`)}function o(a){return e(`/arenas/${a}`,{method:"DELETE"})}function c(a,n){return e(`/arenas/${a}/participants`,{method:"POST",body:n})}export{c as a,s as c,o as d,i as g,t as l};
